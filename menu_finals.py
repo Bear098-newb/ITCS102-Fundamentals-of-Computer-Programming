@@ -19,6 +19,64 @@ while True:
 
     if choice == "1":
         print("\nYou selected Print Statements.")
+        while True:
+            print("\n====================================")
+            print("        PRINT STATEMENTS")
+            print("====================================")
+            print("[1] Display a Simple Text")
+            print("[2] Display Multiple Lines")
+            print("[3] Display Numbers")
+            print("[4] Combine Text and Numbers")
+            print("[5] Use Special Characters")
+            print("[6] Use End Parameter")
+            print("[7] Return to Main Menu")
+            print("====================================")
+
+            sub_choice = input("Enter your choice: ")
+
+            if sub_choice == "1":
+                print("\n--- DISPLAY A SIMPLE TEXT ---")
+                print("Hello World!")
+                print("Explanation: The print() function displays text on the screen.")
+
+            elif sub_choice == "2":
+                print("\n--- DISPLAY MULTIPLE LINES ---")
+                print("Welcome to Python!")
+                print("This is a Print Statement.")
+                print("Enjoy Learning!")
+                print("Explanation: Multiple print() statements display text on separate lines.")
+
+            elif sub_choice == "3":
+                print("\n--- DISPLAY NUMBERS ---")
+                print(100)
+                print(250)
+                print(500)
+                print("Explanation: The print() function can also display numerical values.")
+
+            elif sub_choice == "4":
+                print("\n--- COMBINE TEXT AND NUMBERS ---")
+                print("My age is", 19)
+                print("My favorite number is", 7)
+                print("Explanation: A comma allows us to display text and numbers together.")
+
+            elif sub_choice == "5":
+                print("\n--- SPECIAL CHARACTERS ---")
+                print("Hello\nWorld!")
+                print("Name:\tJuan")
+                print("Explanation: \\n creates a new line, while \\t adds a tab space.")
+
+            elif sub_choice == "6":
+                print("\n--- END PARAMETER ---")
+                print("Hello", end=" ")
+                print("World!")
+                print("Explanation: The end parameter changes what appears at the end of a print statement.")
+
+            elif sub_choice == "7":
+                print("\nReturning to Main Menu...")
+                break
+
+            else:
+                print("\nInvalid choice! Please select from 1-7.")
 
     elif choice == "2":
         print("\nYou selected Variables.")
