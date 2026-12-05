@@ -616,9 +616,176 @@ while True:
 
     elif choice == "7":
         print("\nYou selected Functions.")
+        while True:
+            print("\n====================================")
+            print("              FUNCTIONS")
+            print("====================================")
+            print("[1] Defining a Function")
+            print("[2] Calling a Function")
+            print("[3] Functions with Parameters")
+            print("[4] Multiple Parameters")
+            print("[5] Functions with Return")
+            print("[6] Functions with User Input")
+            print("[7] Simple Calculator Function")
+            print("[8] Return to Main Menu")
+            print("====================================")
+
+            sub_choice = input("Enter your choice: ")
+
+            if sub_choice == "1":
+                print("\n--- DEFINING A FUNCTION ---")
+
+                def greet():
+                    print("Hello! Welcome to Python.")
+
+                greet()
+
+                print("Explanation: The def keyword is used to create a function.")
+
+            elif sub_choice == "2":
+                print("\n--- CALLING A FUNCTION ---")
+
+                def welcome():
+                    print("Welcome to our programming project!")
+
+                welcome()
+                welcome()
+
+                print("Explanation: A function is called by writing its name followed by parentheses.")
+
+            elif sub_choice == "3":
+                print("\n--- FUNCTIONS WITH PARAMETERS ---")
+
+                def greet(name):
+                    print("Hello,", name)
+
+                greet("Juan")
+
+                print("Explanation: Parameters allow functions to receive information.")
+
+            elif sub_choice == "4":
+                print("\n--- MULTIPLE PARAMETERS ---")
+
+                def student_info(name, age):
+                    print("Name:", name)
+                    print("Age:", age)
+
+                student_info("Juan", 19)
+
+                print("Explanation: A function can accept multiple parameters.")
+
+            elif sub_choice == "5":
+                print("\n--- FUNCTIONS WITH RETURN ---")
+
+                def addition(num1, num2):
+                    return num1 + num2
+
+                result = addition(10, 20)
+
+                print("Result:", result)
+
+                print("Explanation: The return statement sends a value back to the function caller.")
+
+            elif sub_choice == "6":
+                print("\n--- FUNCTIONS WITH USER INPUT ---")
+
+                def introduce():
+                    name = input("Enter your name: ")
+                    print("Hello,", name)
+                    print("Welcome to Python programming!")
+
+                introduce()
+
+                print("Explanation: Functions can contain input statements to receive information from users.")
+
+            elif sub_choice == "7":
+                print("\n--- SIMPLE CALCULATOR FUNCTION ---")
+
+                def calculator(num1, num2):
+                    print("Addition:", num1 + num2)
+                    print("Subtraction:", num1 - num2)
+                    print("Multiplication:", num1 * num2)
+                    print("Division:", num1 / num2)
+
+                number1 = float(input("Enter first number: "))
+                number2 = float(input("Enter second number: "))
+
+                if number2 != 0:
+                    calculator(number1, number2)
+                else:
+                    print("Cannot divide by zero.")
+
+                print("Explanation: Functions can organize multiple operations into one reusable block of code.")
+
+            elif sub_choice == "8":
+                print("\nReturning to Main Menu...")
+                break
+
+            else:
+                print("\nInvalid choice! Please select from 1-8.")
+
 
     elif choice == "8":
         print("\nYou selected User-Defined Programs.")
+        while True:
+            print("\n====================================")
+            print("       USER-DEFINED PROGRAMS")
+            print("====================================")
+            print("[1] Run Your Own Program")
+            print("[2] View Instructions")
+            print("[3] Return to Main Menu")
+            print("====================================")
+
+            sub_choice = input("Enter your choice: ")
+
+            if sub_choice == "1":
+                print("\n--- RUN YOUR OWN PROGRAM ---")
+                print("Enter your Python code below.")
+                print("Press ENTER on an empty line to execute.")
+                print("------------------------------------")
+
+                user_code = ""
+
+                while True:
+                    code_line = input()
+
+                    if code_line == "":
+                        break
+
+                    user_code += code_line + "\n"
+
+                if user_code.strip() == "":
+                    print("No code was entered.")
+
+                else:
+                    print("\n--- PROGRAM OUTPUT ---")
+
+                    try:
+                        exec(user_code)
+
+                    except Exception as error:
+                        print("Error:", error)
+
+                    print("\n--- PROGRAM FINISHED ---")
+
+            elif sub_choice == "2":
+                print("\n--- USER INSTRUCTIONS ---")
+                print("1. Select Run Your Own Program.")
+                print("2. Type your Python code.")
+                print("3. Press ENTER on an empty line.")
+                print("4. Your program will execute.")
+                print("5. The output will appear on the screen.")
+
+                print("\nExample:")
+                print('print("Hello World!")')
+
+            elif sub_choice == "3":
+                print("\nReturning to Main Menu...")
+                break
+
+            else:
+                print("\nInvalid choice! Please select from 1-3.")
+
 
     elif choice == "9":
         print("\nThank you for using Python Fundamentals!")
