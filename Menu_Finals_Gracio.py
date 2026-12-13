@@ -1,4 +1,11 @@
-
+name = input("what do i call you?: ")
+print(f"Hello, {name}")
+proceed = input("do you wish to proceed woth the program?(y/n): ")
+if proceed == "y":
+    print("loading....")
+else:
+    print("terminating program...")
+    exit()
 while True:
     print("\n====================================")
     print("       PYTHON FUNDAMENTALS")
